@@ -41,81 +41,78 @@
   />
 </p>
 
-
-
 ---
 
 ## 📌 About Me
 
-* 🎓 Computer Science graduate (Class of 2026) from **Modern Academy for Computer Science and Information Technology**
+* 🎓 Computer Science Graduate (2026) from Modern Academy for Computer Science and Information Technology.
 * 🤖 Hands-on experience in Machine Learning and model development.
 * ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
 * 💻 Familiar with frontend development using React, JavaScript, HTML, and CSS.
 * 🔗 Integrated AI models into backend services through my graduation project, GenoScene.
-* 📚 Currently training in Backend Development at ITI.
 * 🚀 Seeking entry-level opportunities in AI/ML or Backend Development.
-
 
 ---
 
 ## ⚡ What I'm Doing Now
 
-- 🎓 **Training at ITI:** Backend Fundamentals using Node.js *(2026 – Present)*
-- 🤖 **Learning Generative AI:** Agentic AI, RAG (Retrieval-Augmented Generation), and LLMs.
+* 🎓 **ITI Training:** Backend Fundamentals using Node.js *(2026 – Present)*
+* ⚙️ **Self-Learning Backend Development:** Practicing Node.js, Express.js, and MongoDB.
+* 🤖 **Learning Generative AI:** Exploring Agentic AI, RAG, and LLMs.
 
 ---
 
 ## 🏆 Training & Achievements
 
-> 🥇 **4th Place Nationwide — DIGITOPIA Innovation Competition** (MCIT, 29/11/2025), selected among **6,500+ teams** across Egypt.
+> 🏅 **4th Place Nationwide — DIGITOPIA Innovation Competition** (MCIT, 29/11/2025), selected among **6,500+ teams** across Egypt.
 
-- 🔹 **Backend Fundamentals using Node.js** — Information Technology Institute (ITI) *(2026 – Present)*
-- 🔹 **Web Development with Node.js** — IT Gate Academy *(2026)*
-- 🔹 **Machine Learning With Python** — IT Gate Academy *(2025)*
-- 🔹 **Data Science, Machine Learning & NLP Bootcamp** — Udemy *(2025)*
-- 🔹 **Master Python from Beginner to Advanced** — Udemy *(2025)*
+* 🔹 **Backend Fundamentals using Node.js** — Information Technology Institute (ITI) *(2026 – Present)*
+* 🔹 **Web Development with Node.js** — IT Gate Academy *(2026)*
+* 🔹 **Machine Learning With Python** — IT Gate Academy *(2025)*
+* 🔹 **Data Science, Machine Learning & NLP Bootcamp** — Udemy *(2025)*
+* 🔹 **Master Python from Beginner to Advanced** — Udemy *(2025)*
 
 ---
 
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/python.svg" alt="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/javascript.svg" alt="JavaScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/java.svg" alt="Java" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/cplusplus.svg" alt="C++" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/express.svg" alt="Express" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/sql.svg" alt="SQL" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/react.svg" alt="React" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/html5.svg" alt="HTML5" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/css3.svg" alt="CSS3" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/bootstrap.svg" alt="Bootstrap" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/scikitlearn.svg" alt="Scikit-Learn" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/pandas.svg" alt="Pandas" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/numpy.svg" alt="NumPy" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/jupyter.svg" alt="Jupyter" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/git.svg" alt="Git" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/github.svg" alt="GitHub" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/vscode.svg" alt="VS Code" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/postman.svg" alt="Postman" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/railway.svg" alt="Railway" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/python.svg" alt="Python" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/javascript.svg" alt="JavaScript" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/java.svg" alt="Java" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/cplusplus.svg" alt="C++" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/nodejs.svg" alt="Node.js" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/express.svg" alt="Express" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/mongodb.svg" alt="MongoDB" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/sql.svg" alt="SQL" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/react.svg" alt="React" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/html5.svg" alt="HTML5" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/css3.svg" alt="CSS3" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/bootstrap.svg" alt="Bootstrap" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/scikitlearn.svg" alt="Scikit-Learn" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/pandas.svg" alt="Pandas" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/numpy.svg" alt="NumPy" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/jupyter.svg" alt="Jupyter" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/git.svg" alt="Git" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/github.svg" alt="GitHub" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/vscode.svg" alt="VS Code" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/postman.svg" alt="Postman" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/railway.svg" alt="Railway" width="42" height="42" />
 </p>
 
 ---
 
-## 📊 GitHub Analytics & Activity
+## 📊 GitHub Analytics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=maryamemaddd&show_icons=true&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&icon_color=60A5FA&border_color=1E3A8A&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api?username=maryamemaddd&show_icons=true&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&icon_color=60A5FA&border_color=1E3A8A"
     alt="GitHub Stats"
     height="165"
   />
   &nbsp;
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&langs_count=20&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&langs_count=8&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A"
     alt="Top Languages"
     height="165"
   />
@@ -125,28 +122,19 @@
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=maryamemaddd&background=0A192F&border=1E3A8A&stroke=1E3A8A&ring=3B82F6&fire=2563EB&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=94A3B8"
     alt="GitHub Streak"
-    width="95%"
+    width="85%"
   />
 </p>
 
-### 🐍 Contribution Graph Animation
+<!-- ==================== CREATIVE ANIMATION ==================== -->
+
+### ✦ Beyond the Code
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
-      width="100%"
-    />
-  </picture>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=420&height=35&lines=Building+%7C+Learning+%7C+Innovating;Turning+Ideas+Into+Intelligent+Solutions;One+Commit+At+A+Time"
+    alt="Building, learning, and innovating"
+  />
 </p>
 
 ---
