@@ -95,15 +95,16 @@
 
 <p align="center">
   <img
-    src="./assets/contribution-animation.svg"
-    alt="Animated AI Neural Network"
-    width="85%"
+    src="https://ghchart.rshah.org/818CF8/maryamemaddd"
+    alt="Maryam's GitHub Contributions"
+    width="95%"
   />
 </p>
 
 <p align="center">
-  <i>Learn. Build. Innovate.</i>
+  <i>Every contribution tells a story. 💜</i>
 </p>
+
 
 ---
 
