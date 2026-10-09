@@ -8,21 +8,41 @@
   />
 </p>
 
+<!-- ==================== TYPING ANIMATION ==================== -->
+
 <p align="center">
-  <a href="https://github.com/maryamemaddd">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Computer+Science+Graduate;Backend+Developer;Machine+Learning+Enthusiast;Learning+Generative+AI"
-      alt="Typing SVG"
-    />
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate+%7C+2026;Backend+Development+with+Node.js;Machine+Learning+%26+AI;Exploring+LLMs%2C+RAG+%26+AI+Agents"
+    alt="Typing SVG"
+  />
+</p>
+
+<!-- ==================== QUICK INFO ==================== -->
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/Location-Cairo%2C%20Egypt-111827?style=for-the-badge&logo=googlemaps&logoColor=38BDF8"
+    alt="Location"
+  />
+  <img
+    src="https://img.shields.io/badge/Graduate-2026-111827?style=for-the-badge&logo=graduationcap&logoColor=38BDF8"
+    alt="Graduate 2026"
+  />
+  <img
+    src="https://img.shields.io/badge/Currently-ITI%20Trainee-111827?style=for-the-badge&logo=bookstack&logoColor=A78BFA"
+    alt="ITI Trainee"
+  />
 </p>
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=maryamemaddd&color=1D4ED8&style=flat-square&label=Profile+Views"
-    alt="Profile Views"
+    src="https://komarev.com/ghpvc/?username=maryamemaddd&style=flat-square&color=38BDF8&label=PROFILE+VIEWS"
+    alt="Profile views"
   />
 </p>
+
+---
+
 
 ---
 
