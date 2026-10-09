@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" fill="none">
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="1000" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x1="0" y1="0" x2="1000" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#080D19"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(810 150) rotate(90) scale(180 190)">
+      <stop stop-color="#2563EB" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#0B1020" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <clipPath id="clip">
+      <rect x="8" y="8" width="984" height="314" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="2" y="2" width="996" height="326" rx="29" fill="#070B14"/>
+  <rect x="3" y="3" width="994" height="324" rx="28" stroke="url(#border)" stroke-opacity=".8" stroke-width="1.5"/>
+
+  <g clip-path="url(#clip)">
+    <rect x="8" y="8" width="984" height="314" rx="24" fill="url(#panel)"/>
+    <rect x="8" y="8" width="984" height="314" fill="url(#glow)"/>
+
+    <!-- Subtle grid -->
+    <g stroke="#64748B" stroke-opacity=".09">
+      <path d="M40 40H960 M40 80H960 M40 120H960 M40 160H960 M40 200H960 M40 240H960 M40 280H960"/>
+      <path d="M80 20V310 M120 20V310 M160 20V310 M200 20V310 M240 20V310 M280 20V310 M320 20V310 M360 20V310 M400 20V310 M440 20V310 M480 20V310 M520 20V310 M560 20V310 M600 20V310 M640 20V310 M680 20V310 M720 20V310 M760 20V310 M800 20V310 M840 20V310 M880 20V310 M920 20V310"/>
+    </g>
+
+    <!-- Decorative corner marks -->
+    <path d="M36 62V38H60" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M940 292H964V268" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Animated accent -->
+    <rect x="8" y="8" width="984" height="3" fill="url(#accent)">
+      <animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left content -->
+    <text x="56" y="68" fill="#38BDF8" font-family="monospace" font-size="13" letter-spacing="3">HELLO, WORLD!</text>
+
+    <text x="54" y="119" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700">Maryam Emad Hamdy</text>
+
+    <text x="56" y="153" fill="#A5B4FC" font-family="Arial, Helvetica, sans-serif" font-size="19">AI/ML Engineer  •  Backend Developer</text>
+
+    <!-- Divider -->
+    <rect x="56" y="177" width="430" height="1" fill="#334155"/>
+    <rect x="56" y="177" width="100" height="2" fill="url(#accent)"/>
+
+    <text x="56" y="207" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="14">Computer Science Graduate · 2026</text>
+    <text x="56" y="232" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="14">Building backend systems and exploring AI</text>
+
+    <!-- Skill chips -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">
+      <rect x="56" y="255" width="83" height="30" rx="9" fill="#0C2437" stroke="#0EA5E9" stroke-opacity=".6"/>
+      <text x="97.5" y="274" text-anchor="middle" fill="#7DD3FC">Python</text>
+
+      <rect x="149" y="255" width="91" height="30" rx="9" fill="#101D36" stroke="#818CF8" stroke-opacity=".6"/>
+      <text x="194.5" y="274" text-anchor="middle" fill="#C7D2FE">Node.js</text>
+
+      <rect x="250" y="255" width="103" height="30" rx="9" fill="#19172F" stroke="#A78BFA" stroke-opacity=".6"/>
+      <text x="301.5" y="274" text-anchor="middle" fill="#DDD6FE">Machine Learning</text>
+    </g>
+
+    <!-- Right-side AI network illustration -->
+    <g stroke="#38BDF8" stroke-opacity=".48" stroke-width="1.5">
+      <path d="M720 95L790 65L858 103L824 166L750 175L720 95Z"/>
+      <path d="M790 65L824 166L905 190L858 103"/>
+      <path d="M750 175L785 239L905 190L824 166"/>
+      <path d="M858 103L925 75"/>
+      <path d="M785 239L735 265"/>
+      <path d="M905 190L938 237"/>
+      <path d="M720 95L681 137L750 175"/>
+    </g>
+
+    <g fill="#0B1528" stroke="url(#accent)" stroke-width="2">
+      <circle cx="720" cy="95" r="7"/>
+      <circle cx="790" cy="65" r="8"/>
+      <circle cx="858" cy="103" r="9"/>
+      <circle cx="824" cy="166" r="7"/>
+      <circle cx="750" cy="175" r="8"/>
+      <circle cx="905" cy="190" r="8"/>
+      <circle cx="785" cy="239" r="7"/>
+      <circle cx="925" cy="75" r="5"/>
+      <circle cx="735" cy="265" r="5"/>
+      <circle cx="938" cy="237" r="5"/>
+      <circle cx="681" cy="137" r="5"/>
+    </g>
+
+    <!-- Pulsing central node -->
+    <circle cx="824" cy="166" r="19" stroke="#38BDF8" stroke-opacity=".55" stroke-width="1.5">
+      <animate attributeName="r" values="15;25;15" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".7;.1;.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="824" cy="166" r="5" fill="#7DD3FC">
+      <animate attributeName="opacity" values="1;.45;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Bottom-right label -->
+    <rect x="798" y="270" width="157" height="28" rx="8" fill="#0B1728" stroke="#334155"/>
+    <circle cx="815" cy="284" r="4" fill="#34D399"/>
+    <text x="827" y="288" fill="#CBD5E1" font-family="monospace" font-size="11">LEARNING &amp; BUILDING</text>
+  </g>
+</svg>
