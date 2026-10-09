@@ -95,14 +95,16 @@
 <p align="center">
   <a href="https://maryam-emad.surge.sh/" target="_blank">
     <img
-      src="https://img.shields.io/badge/Portfolio-Visit_My_Website-818CF8?style=for-the-badge"
+      src="./assets/icons/portfolio.svg"
       alt="Portfolio"
+      height="40"
     />
   </a>
   <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank">
     <img
-      src="https://img.shields.io/badge/LinkedIn-Maryam_Emad_Hamdy-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"
+      src="./assets/icons/linkedin.svg"
       alt="LinkedIn"
+      height="40"
     />
   </a>
   <a href="mailto:maryamemad.nmh@gmail.com">
@@ -118,6 +120,8 @@
     />
   </a>
 </p>
+
+
 
 
 
