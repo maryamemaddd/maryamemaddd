@@ -39,7 +39,6 @@
 - 🏢 **ITI Training:** Learning Backend Fundamentals using Node.js (2026–Present).
 - 💻 **Self-Learning Backend Development:** Practicing Node.js, Express.js, MongoDB, and REST API development.
 - 🧠 **Generative AI:** Exploring Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models (LLMs).
-- 🛠️ Building practical projects to strengthen my software development skills.
 
 ---
 
@@ -58,55 +57,7 @@
 
 ---
 
-## 🛠️ Languages & Tools
-
-### Programming Languages
-
-<p align="left">
-  <img src="./assets/icons/python.svg" width="45" height="45" alt="Python" />
-  <img src="./assets/icons/javascript.svg" width="45" height="45" alt="JavaScript" />
-  <img src="./assets/icons/java.svg" width="45" height="45" alt="Java" />
-  <img src="./assets/icons/cplusplus.svg" width="45" height="45" alt="C++" />
-</p>
-
-### Backend Development
-
-<p align="left">
-  <img src="./assets/icons/nodejs.svg" width="45" height="45" alt="Node.js" />
-  <img src="./assets/icons/express.svg" width="45" height="45" alt="Express.js" />
-  <img src="./assets/icons/mongodb.svg" width="45" height="45" alt="MongoDB" />
-  <img src="./assets/icons/sql.svg" width="45" height="45" alt="SQL" />
-</p>
-
-### Frontend Development
-
-<p align="left">
-  <img src="./assets/icons/react.svg" width="45" height="45" alt="React" />
-  <img src="./assets/icons/html5.svg" width="45" height="45" alt="HTML5" />
-  <img src="./assets/icons/css3.svg" width="45" height="45" alt="CSS3" />
-  <img src="./assets/icons/bootstrap.svg" width="45" height="45" alt="Bootstrap" />
-</p>
-
-### AI & Data Science
-
-<p align="left">
-  <img src="./assets/icons/scikitlearn.svg" width="45" height="45" alt="Scikit-learn" />
-  <img src="./assets/icons/pandas.svg" width="45" height="45" alt="Pandas" />
-  <img src="./assets/icons/numpy.svg" width="45" height="45" alt="NumPy" />
-  <img src="./assets/icons/jupyter.svg" width="45" height="45" alt="Jupyter Notebook" />
-</p>
-
-### Development Tools
-
-<p align="left">
-  <img src="./assets/icons/git.svg" width="45" height="45" alt="Git" />
-  <img src="./assets/icons/github.svg" width="45" height="45" alt="GitHub" />
-  <img src="./assets/icons/vscode.svg" width="45" height="45" alt="Visual Studio Code" />
-  <img src="./assets/icons/postman.svg" width="45" height="45" alt="Postman" />
-  <img src="./assets/icons/railway.svg" width="45" height="45" alt="Railway" />
-</p>
-
----
+## 🛠️ Languages & Tools <p align="center"> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/python.svg" alt="Python" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/javascript.svg" alt="JavaScript" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/java.svg" alt="Java" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/cplusplus.svg" alt="C++" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/express.svg" alt="Express" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/sql.svg" alt="SQL" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/react.svg" alt="React" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/html5.svg" alt="HTML5" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/css3.svg" alt="CSS3" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/bootstrap.svg" alt="Bootstrap" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/scikitlearn.svg" alt="Scikit-Learn" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/pandas.svg" alt="Pandas" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/numpy.svg" alt="NumPy" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/jupyter.svg" alt="Jupyter" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/git.svg" alt="Git" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/github.svg" alt="GitHub" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/vscode.svg" alt="VS Code" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/postman.svg" alt="Postman" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/railway.svg" alt="Railway" width="48" height="48" /> </p> ---
 
 ## 📊 GitHub Analytics
 
