@@ -39,52 +39,12 @@ Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from 
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Languages & Tools
 
-### 💻 Languages
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,java,cpp&theme=dark" alt="Languages: Python, JavaScript, Java, C++" />
+    <img src="https://skillicons.dev/icons?i=py,js,java,cpp,nodejs,express,mongodb,mysql,react,html,css,bootstrap,sklearn,pandas,numpy,jupyter,git,github,vscode,postman,railway&perline=11&theme=dark" alt="Languages & Tools: Python, JavaScript, Java, C++, Node.js, Express, MongoDB, SQL, React, HTML5, CSS3, Bootstrap, Scikit-learn, Pandas, NumPy, Jupyter, Git, GitHub, VS Code, Postman, Railway" />
   </a>
-</p>
-
-### 🌐 Backend & Databases
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mongoose,mysql,postman&theme=dark" alt="Backend & Databases: Node.js, Express, MongoDB, Mongoose, SQL, Postman" />
-  </a>
-  <br/>
-  <img src="https://img.shields.io/badge/REST_APIs-0A192F?style=flat-square&logoColor=white" alt="REST APIs" />
-</p>
-
-### 🧠 Machine Learning & Data
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy,matplot,seaborn,jupyter&theme=dark" alt="ML & Data: Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter" />
-  </a>
-</p>
-
-### 🎨 Frontend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark" alt="Frontend: HTML5, CSS3, React, Bootstrap" />
-  </a>
-</p>
-
-### ⚙️ Tools & Platforms
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,colab,railway&theme=dark" alt="Tools: Git, GitHub, VS Code, Google Colab, Railway" />
-  </a>
-</p>
-
-### 🤖 Generative AI
-<p align="left">
-  <img src="https://img.shields.io/badge/LLMs-0A192F?style=for-the-badge&logoColor=white" alt="LLMs" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/RAG-0A192F?style=for-the-badge&logoColor=white" alt="RAG" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Agentic_AI-0A192F?style=for-the-badge&logoColor=white" alt="Agentic AI" />
 </p>
 
 ---
