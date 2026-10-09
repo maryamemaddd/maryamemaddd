@@ -95,7 +95,7 @@
 <p align="center">
 <a href="https://maryam-emad.surge.sh/" target="_blank">
   <img
-    src="./assets/portfolio.svg"
+    src="./assets/icons/portfolio.svg"
     alt="Portfolio"
     width="28"
     height="28"
@@ -104,7 +104,7 @@
 </a>
 <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank">
   <img
-    src="./assets/linkedin.svg"
+    src="./assets/icons/linkedin.svg"
     alt="LinkedIn"
     width="28"
     height="28"
