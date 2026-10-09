@@ -91,14 +91,46 @@
 
 <!-- ==================== CREATIVE ANIMATION ==================== -->
 
+<!-- ==================== GITHUB CONTRIBUTIONS ==================== -->
+
+## ✦ Beyond the Code
+
+<p align="center">
+  <i>Every commit is a step forward. Every project is a new challenge.</i>
+</p>
+
 ### 🐍 Contribution Graph Animation
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" width="70%" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="Maryam's GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
   </picture>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Code-Learn-818CF8?style=flat-square&logo=github&logoColor=white" alt="Code and Learn" />
+  <img src="https://img.shields.io/badge/Build-Innovate-38BDF8?style=flat-square&logo=github&logoColor=white" alt="Build and Innovate" />
+  <img src="https://img.shields.io/badge/Repeat-Keep_Growing-C084FC?style=flat-square&logo=github&logoColor=white" alt="Keep Growing" />
+</p>
+
+<p align="center">
+  <i>Learning continuously. Building consistently. Growing with every contribution. 💜</i>
+</p>
+
+---
+
 
 
 ---
