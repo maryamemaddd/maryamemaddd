@@ -72,7 +72,7 @@ Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=maryamemaddd&show_icons=true&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&icon_color=60A5FA&border_color=1E3A8A&hide_border=false" alt="GitHub Stats" height="165" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A&hide_border=false" alt="Top Languages" height="165" />
+   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&langs_count=20&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A&hide_border=false" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
