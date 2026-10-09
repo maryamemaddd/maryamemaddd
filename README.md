@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Maryam Emad Hamdy — AI/ML Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/banner.svg" alt="Maryam Emad Hamdy — AI/ML Engineer" width="100%" />
 </p>
 
 <p align="center">
