@@ -25,35 +25,35 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science graduate (2026) from Modern Academy for Computer Science and Information Technology.
-- 🤖 Hands-on experience in Machine Learning, including model training, evaluation, and feature selection.
-- ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
-- 🧬 Integrated AI models with backend services through my graduation project, **GenoScene**.
-- 📚 Currently training in Backend Development using Node.js at ITI.
-- 🎯 Seeking entry-level opportunities in **AI/ML Engineering** or **Backend Development**.
+* 🎓 Computer Science graduate (2026) from Modern Academy for Computer Science and Information Technology.
+* 🤖 Hands-on experience in Machine Learning, including model training, evaluation, and feature selection.
+* ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
+* 🧬 Integrated AI models with backend services through my graduation project, **GenoScene**.
+* 📚 Currently training in Backend Development using Node.js at ITI.
+* 🎯 Seeking entry-level opportunities in **AI/ML Engineering** or **Backend Development**.
 
 ---
 
 ## 🚀 What I'm Doing Now
 
-- 🏢 **ITI Training:** Learning Backend Fundamentals using Node.js (2026–Present).
-- 💻 **Self-Learning Backend Development:** Practicing Node.js, Express.js, MongoDB, and REST API development.
-- 🧠 **Generative AI:** Exploring Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models (LLMs).
+* 🏢 **ITI Training:** Learning Backend Fundamentals using Node.js (2026–Present).
+* 💻 **Self-Learning Backend Development:** Practicing Node.js, Express.js, MongoDB, and REST API development.
+* 🧠 **Generative AI:** Exploring Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models (LLMs).
 
 ---
 
 ## 🏆 Training & Achievements
 
-- 🥇 **4th Place Nationwide — DIGITOPIA Innovation Competition**
+* 🥇 **4th Place Nationwide — DIGITOPIA Innovation Competition**
   - Ministry of Communications and Information Technology (MCIT), November 2025.
   - Placed 4th nationwide among 6,500+ teams.
   - Software Solutions & AI Track — Impact Innovator Category.
 
-- 💻 **Backend Fundamentals using Node.js** — ITI (2026–Present).
-- 🌐 **Web Development with Node.js** — IT Gate Academy (2026).
-- 🤖 **Machine Learning With Python** — IT Gate Academy (2025).
-- 📊 **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
-- 🐍 **Master Python from Beginner to Advanced** — Udemy (2025).
+* 💻 **Backend Fundamentals using Node.js** — ITI (2026–Present).
+* 🌐 **Web Development with Node.js** — IT Gate Academy (2026).
+* 🤖 **Machine Learning With Python** — IT Gate Academy (2025).
+* 📊 **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
+* 🐍 **Master Python from Beginner to Advanced** — Udemy (2025).
 
 ---
 
@@ -91,60 +91,14 @@
 
 <!-- ==================== CREATIVE ANIMATION ==================== -->
 
-## ✦ Beyond the Code
-
-<p align="center">
-  <i>A year of learning, building, and contributing.</i>
-</p>
-
-### 📅 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/818CF8/maryamemaddd"
-    alt="GitHub Contributions Calendar"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/maryamemaddd">
-    <img
-      src="https://img.shields.io/badge/GitHub_Activity-View_Profile-818CF8?style=for-the-badge&logo=github&logoColor=white"
-      alt="View GitHub Activity"
-    />
-  </a>
-</p>
-
 ### 🐍 Contribution Graph Animation
-
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
-      width="100%"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" width="75%" />
   </picture>
 </p>
-
-<p align="center">
-  <i>Every day is an opportunity to learn something new. 💜</i>
-</p>
-
----
-
-
----
-
 
 
 ---
