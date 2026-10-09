@@ -99,11 +99,8 @@
     alt="Portfolio"
   />
 </a>
-  <a href="https://linkedin.com/in/maryam-emad-hamdy">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
+    <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Maryam_Emad_Hamdy-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:maryamemad.nmh@gmail.com">
     <img
