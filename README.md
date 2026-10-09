@@ -128,14 +128,19 @@
 
 <!-- ==================== CREATIVE ANIMATION ==================== -->
 
+<!-- ==================== CREATIVE ANIMATION ==================== -->
+
 ### ✦ Beyond the Code
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=420&height=35&lines=Building+%7C+Learning+%7C+Innovating;Turning+Ideas+Into+Intelligent+Solutions;One+Commit+At+A+Time"
-    alt="Building, learning, and innovating"
+    src="./assets/contribution-animation.svg"
+    alt="Animated AI Neural Network"
+    width="85%"
   />
 </p>
+```
+
 
 ---
 
