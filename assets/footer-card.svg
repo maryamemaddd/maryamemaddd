@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1000" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10172A"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#17102B"/>
+    </linearGradient>
+
+    <linearGradient id="line" x1="0" y1="0" x2="1000" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset=".5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="textGradient" x1="50" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+
+    <radialGradient id="ambient" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 110) rotate(90) scale(120 250)">
+      <stop stop-color="#7C3AED" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="footerClip">
+      <rect x="5" y="5" width="990" height="220" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="998" height="228" rx="28" fill="#080B14"/>
+  <rect x="2" y="2" width="996" height="226" rx="27" stroke="#334155" stroke-width="1.5"/>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="5" y="5" width="990" height="220" rx="24" fill="url(#background)"/>
+    <rect x="5" y="5" width="990" height="220" fill="url(#ambient)"/>
+
+    <!-- Decorative top line -->
+    <rect x="5" y="5" width="990" height="2" fill="url(#line)"/>
+
+    <!-- Circuit pattern -->
+    <g stroke="#64748B" stroke-opacity=".25" stroke-width="1.2">
+      <path d="M690 20V45H735V65H780"/>
+      <path d="M760 20V35H830V55H890"/>
+      <path d="M820 90H860V115H915"/>
+      <path d="M700 150H750V175H800"/>
+      <path d="M855 145V170H920V190"/>
+      <path d="M930 70V95H970"/>
+      <path d="M680 195H720V210"/>
+    </g>
+
+    <g fill="#38BDF8">
+      <circle cx="735" cy="45" r="3"/>
+      <circle cx="780" cy="65" r="3"/>
+      <circle cx="830" cy="35" r="3"/>
+      <circle cx="890" cy="55" r="3"/>
+      <circle cx="915" cy="115" r="3"/>
+      <circle cx="800" cy="175" r="3"/>
+      <circle cx="920" cy="190" r="3"/>
+    </g>
+
+    <!-- Animated light along the top edge -->
+    <rect x="5" y="4" width="150" height="3" rx="1.5" fill="#E0F2FE">
+      <animate attributeName="x" values="-150;1000;-150" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Closing message -->
+    <text x="48" y="48"
+          fill="#94A3B8"
+          font-family="monospace"
+          font-size="12"
+          letter-spacing="3">THANKS FOR VISITING</text>
+
+    <text x="46" y="91"
+          fill="url(#textGradient)"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="27"
+          font-weight="700">Let's build something</text>
+
+    <text x="46" y="123"
+          fill="#F8FAFC"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="27"
+          font-weight="700">meaningful with AI.</text>
+
+    <text x="48" y="153"
+          fill="#94A3B8"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="13">Always learning. Always building. Always improving.</text>
+
+    <!-- Contact buttons -->
+    <a href="https://linkedin.com/in/maryam-emad-hamdy">
+      <rect x="48" y="174" width="126" height="32" rx="9"
+            fill="#172554" stroke="#3B82F6" stroke-opacity=".8"/>
+      <text x="111" y="194" text-anchor="middle"
+            fill="#DBEAFE" font-family="Arial, Helvetica, sans-serif"
+            font-size="12" font-weight="600">LET'S CONNECT ↗</text>
+    </a>
+
+    <a href="mailto:maryamemad.nmh@gmail.com">
+      <rect x="184" y="174" width="110" height="32" rx="9"
+            fill="#1E1B35" stroke="#8B5CF6" stroke-opacity=".8"/>
+      <text x="239" y="194" text-anchor="middle"
+            fill="#DDD6FE" font-family="Arial, Helvetica, sans-serif"
+            font-size="12" font-weight="600">SAY HELLO ↗</text>
+    </a>
+
+    <!-- Right-side orbit illustration -->
+    <g transform="translate(850 112)">
+      <circle r="63" stroke="#64748B" stroke-opacity=".2" stroke-width="1"/>
+      <circle r="45" stroke="#64748B" stroke-opacity=".35" stroke-dasharray="4 6"/>
+      <ellipse rx="63" ry="23" stroke="#818CF8" stroke-opacity=".65" transform="rotate(-35)"/>
+      <ellipse rx="63" ry="23" stroke="#38BDF8" stroke-opacity=".65" transform="rotate(35)"/>
+
+      <circle r="13" fill="#172554" stroke="#38BDF8" stroke-width="1.5"/>
+      <circle r="5" fill="#7DD3FC">
+        <animate attributeName="r" values="4;6;4" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="51" cy="-36" r="5" fill="#C4B5FD"/>
+      <circle cx="-50" cy="34" r="5" fill="#38BDF8"/>
+      <circle cx="28" cy="48" r="4" fill="#A78BFA"/>
+
+      <circle r="73" stroke="#38BDF8" stroke-opacity=".18" stroke-dasharray="2 9">
+        <animateTransform attributeName="transform" type="rotate"
+          from="0" to="360" dur="30s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Footer signature -->
+    <text x="950" y="215" text-anchor="end"
+          fill="#64748B" font-family="monospace" font-size="10">
+      MADE WITH CURIOSITY
+    </text>
+  </g>
+</svg>
