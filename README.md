@@ -1,18 +1,24 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1E3A8A,100:1D4ED8&height=220&section=header&text=Maryam%20Emad%20Hamdy&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Backend%20Developer&descAlignY=58&descAlign=50" width="100%" alt="Maryam Emad Hamdy Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1E3A8A,100:1D4ED8&height=260&section=header&text=Maryam%20Emad%20Hamdy&fontSize=46&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Backend%20Developer%20%7C%20Machine%20Learning&descSize=20&descAlignY=60&descAlign=50" width="100%" alt="Maryam Emad Hamdy Header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/maryamemaddd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Computer+Science+Graduate;Backend+Developer;Machine+Learning+Enthusiast;Learning+Generative+AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&repeat=true&width=720&height=40&lines=Computer+Science+Graduate;Backend+Developer+(Node.js);Machine+Learning;Learning+Generative+AI%3A+LLMs%2C+RAG+%26+Agents;Open+to+Work" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Location-Cairo%2C%20Egypt-1D4ED8?style=flat-square&labelColor=0A192F" alt="Location" />
+  <img src="https://img.shields.io/badge/CS%20Graduate-2026-1D4ED8?style=flat-square&labelColor=0A192F" alt="CS Graduate 2026" />
+  <img src="https://img.shields.io/badge/Trainee-ITI-1D4ED8?style=flat-square&labelColor=0A192F" alt="ITI Trainee" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-22C55E?style=flat-square&labelColor=0A192F" alt="Open to Work" />
   <img src="https://komarev.com/ghpvc/?username=maryamemaddd&color=1D4ED8&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:3B82F6,100:0A192F&height=3&section=header" width="100%" alt="Divider" />
+</p>
 
 ## 📌 About Me
 
@@ -72,7 +78,7 @@ Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=maryamemaddd&show_icons=true&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&icon_color=60A5FA&border_color=1E3A8A&hide_border=false" alt="GitHub Stats" height="165" />
   &nbsp;
-   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&langs_count=20&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A&hide_border=false" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&langs_count=20&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A&hide_border=false" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
