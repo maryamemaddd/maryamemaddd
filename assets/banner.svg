@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="100%" height="240" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1A"/>
+      <stop offset="50%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#0E2340"/>
+    </linearGradient>
+
+    <!-- Royal Blue Accent Glow -->
+    <radialGradient id="radialGlow" cx="80%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0A192F" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="20%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#1E40AF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0A192F" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent Line Gradient -->
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Neural Dot Pattern -->
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1" fill="#3B82F6" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'SF Pro Display', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      font-size: 34px;
+      fill: #FFFFFF;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      fill: #93C5FD;
+      letter-spacing: 0.2px;
+    }
+    .badge-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      fill: #BFDBFE;
+      letter-spacing: 1.2px;
+    }
+    .desc {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 13px;
+      fill: #94A3B8;
+    }
+    .node-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 10px;
+      fill: #60A5FA;
+      letter-spacing: 0.5px;
+    }
+  </style>
+
+  <!-- Card Background -->
+  <rect width="850" height="240" rx="16" fill="url(#bgGradient)"/>
+  <rect width="850" height="240" rx="16" fill="url(#radialGlow)"/>
+  <rect width="850" height="240" rx="16" fill="url(#leftGlow)"/>
+  <rect width="850" height="240" rx="16" fill="url(#gridPattern)"/>
+
+  <!-- Outer Border -->
+  <rect width="848" height="238" x="1" y="1" rx="15" fill="none" stroke="#1E3A8A" stroke-width="1.5" stroke-opacity="0.8"/>
+
+  <!-- Left Content Column -->
+  <!-- Top Role Pill -->
+  <g transform="translate(48, 32)">
+    <rect width="180" height="26" rx="13" fill="#1E3A8A" fill-opacity="0.45" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.6"/>
+    <circle cx="14" cy="13" r="4" fill="#38BDF8"/>
+    <text x="26" y="17" class="badge-text">AI / ML ENGINEER</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="48" y="98" class="title">Maryam Emad Hamdy</text>
+
+  <!-- Focus / Subtitle -->
+  <text x="48" y="128" class="subtitle">Machine Learning &amp; Deep Learning Practitioner</text>
+
+  <!-- Education & Affiliation -->
+  <text x="48" y="156" class="desc">Computer Science Graduate (2026) • Modern Academy for CS &amp; IT</text>
+
+  <!-- Bottom Accent Highlights -->
+  <g transform="translate(48, 182)">
+    <!-- Pill 1 -->
+    <rect width="138" height="24" rx="6" fill="#0F2B48" stroke="#2563EB" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="69" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">Forensic AI Phenotyping</text>
+
+    <!-- Pill 2 -->
+    <g transform="translate(146, 0)">
+      <rect width="144" height="24" rx="6" fill="#0F2B48" stroke="#2563EB" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="72" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">Diffusion &amp; Ensembles</text>
+    </g>
+
+    <!-- Pill 3 -->
+    <g transform="translate(298, 0)">
+      <rect width="146" height="24" rx="6" fill="#0F2B48" stroke="#2563EB" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="73" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">End-to-End AI Pipelines</text>
+    </g>
+  </g>
+
+  <!-- Right Side: AI Neural Network Graphic -->
+  <g transform="translate(610, 30)">
+    <!-- Network Connections -->
+    <path d="M 30 50 L 100 25 L 170 60 L 100 120 Z" stroke="#2563EB" stroke-width="1.2" stroke-opacity="0.4" fill="none"/>
+    <path d="M 30 50 L 70 95 L 140 145 L 170 60" stroke="#3B82F6" stroke-width="1.2" stroke-opacity="0.35" fill="none"/>
+    <path d="M 100 25 L 70 95 L 100 120 L 170 110" stroke="#1D4ED8" stroke-width="1.2" stroke-opacity="0.4" fill="none"/>
+    <path d="M 30 110 L 70 95 L 100 25" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.25" fill="none"/>
+    <path d="M 30 110 L 100 120 L 140 145" stroke="#2563EB" stroke-width="1.2" stroke-opacity="0.3" fill="none"/>
+
+    <!-- Cross connectors -->
+    <line x1="30" y1="50" x2="170" y2="110" stroke="#1E40AF" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.3"/>
+    <line x1="100" y1="25" x2="140" y2="145" stroke="#1E40AF" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.3"/>
+
+    <!-- Nodes with outer rings -->
+    <!-- Node 1: Input -->
+    <circle cx="30" cy="50" r="10" fill="#1E3A8A" fill-opacity="0.4" stroke="#3B82F6" stroke-width="1"/>
+    <circle cx="30" cy="50" r="4" fill="#60A5FA"/>
+
+    <!-- Node 2: Top -->
+    <circle cx="100" cy="25" r="12" fill="#1E3A8A" fill-opacity="0.5" stroke="#60A5FA" stroke-width="1.2"/>
+    <circle cx="100" cy="25" r="5" fill="#93C5FD"/>
+
+    <!-- Node 3: Center -->
+    <circle cx="70" cy="95" r="14" fill="#1D4ED8" fill-opacity="0.4" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="70" cy="95" r="6" fill="#38BDF8"/>
+
+    <!-- Node 4: Bottom-Left -->
+    <circle cx="30" cy="110" r="9" fill="#1E3A8A" fill-opacity="0.4" stroke="#3B82F6" stroke-width="1"/>
+    <circle cx="30" cy="110" r="3.5" fill="#60A5FA"/>
+
+    <!-- Node 5: Output Right -->
+    <circle cx="170" cy="60" r="14" fill="#1E3A8A" fill-opacity="0.6" stroke="#60A5FA" stroke-width="1.5"/>
+    <circle cx="170" cy="60" r="6" fill="#FFFFFF"/>
+
+    <!-- Node 6: Mid-Bottom -->
+    <circle cx="100" cy="120" r="10" fill="#1E3A8A" fill-opacity="0.4" stroke="#3B82F6" stroke-width="1"/>
+    <circle cx="100" cy="120" r="4" fill="#60A5FA"/>
+
+    <!-- Node 7: Output-Bottom -->
+    <circle cx="170" cy="110" r="11" fill="#1E3A8A" fill-opacity="0.5" stroke="#3B82F6" stroke-width="1.2"/>
+    <circle cx="170" cy="110" r="4.5" fill="#93C5FD"/>
+
+    <!-- Node 8: Deep Bottom -->
+    <circle cx="140" cy="145" r="8" fill="#1E3A8A" fill-opacity="0.4" stroke="#2563EB" stroke-width="1"/>
+    <circle cx="140" cy="145" r="3" fill="#60A5FA"/>
+
+    <!-- Labels -->
+    <text x="178" y="46" class="node-text">ML / DL</text>
+    <text x="178" y="128" class="node-text">SDXL</text>
+  </g>
+
+  <!-- Bottom Accent Stripe -->
+  <rect x="0" y="237" width="850" height="3" fill="url(#lineGrad)" rx="1.5"/>
+</svg>
