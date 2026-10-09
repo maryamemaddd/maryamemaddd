@@ -91,12 +91,29 @@
 
 <!-- ==================== CREATIVE ANIMATION ==================== -->
 
-<!-- ==================== GITHUB CONTRIBUTIONS ==================== -->
-
 ## ✦ Beyond the Code
 
 <p align="center">
-  <i>Every commit is a step forward. Every project is a new challenge.</i>
+  <i>A year of learning, building, and contributing.</i>
+</p>
+
+### 📅 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/818CF8/maryamemaddd"
+    alt="GitHub Contributions Calendar"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/maryamemaddd">
+    <img
+      src="https://img.shields.io/badge/GitHub_Activity-View_Profile-818CF8?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Activity"
+    />
+  </a>
 </p>
 
 ### 🐍 Contribution Graph Animation
@@ -112,7 +129,7 @@
       srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
     />
     <img
-      alt="Maryam's GitHub Contribution Snake Animation"
+      alt="GitHub Contribution Snake Animation"
       src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg"
       width="100%"
     />
@@ -120,14 +137,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Code-Learn-818CF8?style=flat-square&logo=github&logoColor=white" alt="Code and Learn" />
-  <img src="https://img.shields.io/badge/Build-Innovate-38BDF8?style=flat-square&logo=github&logoColor=white" alt="Build and Innovate" />
-  <img src="https://img.shields.io/badge/Repeat-Keep_Growing-C084FC?style=flat-square&logo=github&logoColor=white" alt="Keep Growing" />
+  <i>Every day is an opportunity to learn something new. 💜</i>
 </p>
 
-<p align="center">
-  <i>Learning continuously. Building consistently. Growing with every contribution. 💜</i>
-</p>
+---
+
 
 ---
 
