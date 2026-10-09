@@ -90,14 +90,12 @@ An application that uses SNP genotype data to predict eye color, hair color, and
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/maryam-emad-hamdy">
-    <img src="https://img.shields.io/badge/LinkedIn-Maryam%20Emad%20Hamdy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:maryamemad.nmh@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="https://github.com/maryamemaddd">
+    <img src="./assets/footer-card.svg"
+         width="100%"
+         alt="Thanks for visiting my GitHub profile. Let's build something meaningful with AI." />
   </a>
 </p>
-
 <p align="center">
   <img src="./assets/profile-card.svg" alt="Maryam Emad Hamdy — AI/ML Engineer and Backend Developer" width="100%" />
 </p>
