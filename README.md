@@ -42,27 +42,27 @@ Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from 
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0A192F?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0A192F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-0A192F?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0A192F?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Node.js-0A192F?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-0A192F?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-0A192F?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/SQL-0A192F?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/React-0A192F?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-0A192F?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0A192F?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-0A192F?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/scikit--learn-0A192F?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Pandas-0A192F?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0A192F?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-0A192F?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Git-0A192F?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-0A192F?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-0A192F?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Railway-0A192F?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/python.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/javascript.svg" alt="JavaScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/java.svg" alt="Java" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/cplusplus.svg" alt="C++" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/express.svg" alt="Express" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/sql.svg" alt="SQL" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/react.svg" alt="React" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/html5.svg" alt="HTML5" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/css3.svg" alt="CSS3" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/bootstrap.svg" alt="Bootstrap" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/scikitlearn.svg" alt="Scikit-Learn" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/pandas.svg" alt="Pandas" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/numpy.svg" alt="NumPy" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/jupyter.svg" alt="Jupyter" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/git.svg" alt="Git" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/github.svg" alt="GitHub" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/vscode.svg" alt="VS Code" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/postman.svg" alt="Postman" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/railway.svg" alt="Railway" width="48" height="48" />
 </p>
 
 ---
