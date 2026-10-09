@@ -47,11 +47,14 @@
 
 ## 📌 About Me
 
-Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from Modern Academy for Computer Science and Information Technology, based in Cairo, Egypt, with a strong foundation in **Machine Learning** and **AI**.
+* 🎓 Computer Science graduate (Class of 2026) from **Modern Academy for Computer Science and Information Technology**
+* 🤖 Hands-on experience in Machine Learning and model development.
+* ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
+* 💻 Familiar with frontend development using React, JavaScript, HTML, and CSS.
+* 🔗 Integrated AI models into backend services through my graduation project, GenoScene.
+* 📚 Currently training in Backend Development at ITI.
+* 🚀 Seeking entry-level opportunities in AI/ML or Backend Development.
 
-I specialize in backend development, engineering REST APIs with **Node.js/Express**, **MongoDB**, and **JWT authentication**, with practical experience integrating backend services with AI models.
-
-Currently training at the **Information Technology Institute (ITI)**, I am actively seeking an entry-level **AI/ML Engineer** or **backend-oriented** role.
 
 ---
 
