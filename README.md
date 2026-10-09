@@ -94,12 +94,7 @@
 
 <p align="center">
  
-<a href="https://maryam-emad.surge.sh/" target="_blank">
-  <img
-    src="https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-818CF8?style=for-the-badge&logo=briefcase&logoColor=white"
-    alt="Portfolio"
-  />
-</a>
+<a href="https://maryam-emad.surge.sh/" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-818CF8?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /> </a>
 
   <a href="https://linkedin.com/in/maryam-emad-hamdy">
     <img
