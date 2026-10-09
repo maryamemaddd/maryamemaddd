@@ -91,18 +91,13 @@
 
 <!-- ==================== CREATIVE ANIMATION ==================== -->
 
-## ✦ Beyond the Code
-
+### 🐍 Contribution Graph Animation
 <p align="center">
-  <img
-    src="https://ghchart.rshah.org/818CF8/maryamemaddd"
-    alt="Maryam's GitHub Contributions"
-    width="95%"
-  />
-</p>
-
-<p align="center">
-  <i>Every contribution tells a story. 💜</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 
 
