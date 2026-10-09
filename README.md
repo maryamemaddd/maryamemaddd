@@ -1,103 +1,111 @@
-<!-- ==================== HEADER CARD ==================== -->
+<!-- ==================== ABOUT ME ==================== -->
+
+<h1 align="center">Hi there, I'm Maryam 👋</h1>
 
 <p align="center">
-  <img
-    src="./assets/profile-card.svg"
-    alt="Maryam Emad Hamdy - AI/ML Engineer and Backend Developer"
-    width="100%"
-  />
+  <img src="./assets/profile-card.svg" alt="Maryam Emad Hamdy - Profile" width="100%" />
 </p>
 
-<!-- ==================== TYPING ANIMATION ==================== -->
-
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate+%7C+2026;Backend+Development+with+Node.js;Machine+Learning+%26+AI;Exploring+LLMs%2C+RAG+%26+AI+Agents"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Backend+Developer;Building+AI-Powered+Solutions;Always+Learning%2C+Always+Building"
     alt="Typing SVG"
   />
 </p>
 
-<!-- ==================== QUICK INFO ==================== -->
-
 <p align="center">
-  <img
-    src="https://img.shields.io/badge/Location-Cairo%2C%20Egypt-111827?style=for-the-badge&logo=googlemaps&logoColor=38BDF8"
-    alt="Location"
-  />
-  <img
-    src="https://img.shields.io/badge/Graduate-2026-111827?style=for-the-badge&logo=graduationcap&logoColor=38BDF8"
-    alt="Graduate 2026"
-  />
-  <img
-    src="https://img.shields.io/badge/Currently-ITI%20Trainee-111827?style=for-the-badge&logo=bookstack&logoColor=A78BFA"
-    alt="ITI Trainee"
-  />
+  <img src="https://img.shields.io/badge/📍_Cairo-Egypt-818CF8?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/🎓_Graduate-2026-38BDF8?style=for-the-badge" alt="Graduate 2026" />
+  <img src="https://img.shields.io/badge/ITI-Trainee-C084FC?style=for-the-badge" alt="ITI Trainee" />
 </p>
 
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=maryamemaddd&style=flat-square&color=38BDF8&label=PROFILE+VIEWS"
-    alt="Profile views"
-  />
+  <img src="https://komarev.com/ghpvc/?username=maryamemaddd&label=Profile%20Views&color=818CF8&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-## 📌 About Me
+## 👩‍💻 About Me
 
-* 🎓 Computer Science Graduate (2026) from Modern Academy for Computer Science and Information Technology.
-* 🤖 Hands-on experience in Machine Learning and model development.
-* ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
-* 💻 Familiar with frontend development using React, JavaScript, HTML, and CSS.
-* 🔗 Integrated AI models into backend services through my graduation project, GenoScene.
-* 🚀 Seeking entry-level opportunities in AI/ML or Backend Development.
+- 🎓 Computer Science graduate (2026) from Modern Academy for Computer Science and Information Technology.
+- 🤖 Hands-on experience in Machine Learning, including model training, evaluation, and feature selection.
+- ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
+- 🧬 Integrated AI models with backend services through my graduation project, **GenoScene**.
+- 📚 Currently training in Backend Development using Node.js at ITI.
+- 🎯 Seeking entry-level opportunities in **AI/ML Engineering** or **Backend Development**.
 
 ---
 
-## ⚡ What I'm Doing Now
+## 🚀 What I'm Doing Now
 
-* 🎓 **ITI Training:** Backend Fundamentals using Node.js *(2026 – Present)*
-* ⚙️ **Self-Learning Backend Development:** Practicing Node.js, Express.js, and MongoDB.
-* 🤖 **Learning Generative AI:** Exploring Agentic AI, RAG, and LLMs.
+- 🏢 **ITI Training:** Learning Backend Fundamentals using Node.js (2026–Present).
+- 💻 **Self-Learning Backend Development:** Practicing Node.js, Express.js, MongoDB, and REST API development.
+- 🧠 **Generative AI:** Exploring Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models (LLMs).
+- 🛠️ Building practical projects to strengthen my software development skills.
 
 ---
 
 ## 🏆 Training & Achievements
 
-> 🏅 **4th Place Nationwide — DIGITOPIA Innovation Competition** (MCIT, 29/11/2025), selected among **6,500+ teams** across Egypt.
+- 🥇 **4th Place Nationwide — DIGITOPIA Innovation Competition**
+  - Ministry of Communications and Information Technology (MCIT), November 2025.
+  - Placed 4th nationwide among 6,500+ teams.
+  - Software Solutions & AI Track — Impact Innovator Category.
 
-* 🔹 **Backend Fundamentals using Node.js** — Information Technology Institute (ITI) *(2026 – Present)*
-* 🔹 **Web Development with Node.js** — IT Gate Academy *(2026)*
-* 🔹 **Machine Learning With Python** — IT Gate Academy *(2025)*
-* 🔹 **Data Science, Machine Learning & NLP Bootcamp** — Udemy *(2025)*
-* 🔹 **Master Python from Beginner to Advanced** — Udemy *(2025)*
+- 💻 **Backend Fundamentals using Node.js** — ITI (2026–Present).
+- 🌐 **Web Development with Node.js** — IT Gate Academy (2026).
+- 🤖 **Machine Learning With Python** — IT Gate Academy (2025).
+- 📊 **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
+- 🐍 **Master Python from Beginner to Advanced** — Udemy (2025).
 
 ---
 
 ## 🛠️ Languages & Tools
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/python.svg" alt="Python" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/javascript.svg" alt="JavaScript" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/java.svg" alt="Java" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/cplusplus.svg" alt="C++" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/nodejs.svg" alt="Node.js" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/express.svg" alt="Express" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/mongodb.svg" alt="MongoDB" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/sql.svg" alt="SQL" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/react.svg" alt="React" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/html5.svg" alt="HTML5" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/css3.svg" alt="CSS3" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/bootstrap.svg" alt="Bootstrap" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/scikitlearn.svg" alt="Scikit-Learn" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/pandas.svg" alt="Pandas" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/numpy.svg" alt="NumPy" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/jupyter.svg" alt="Jupyter" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/git.svg" alt="Git" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/github.svg" alt="GitHub" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/vscode.svg" alt="VS Code" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/postman.svg" alt="Postman" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/railway.svg" alt="Railway" width="42" height="42" />
+### Programming Languages
+
+<p align="left">
+  <img src="./assets/icons/python.svg" width="45" height="45" alt="Python" />
+  <img src="./assets/icons/javascript.svg" width="45" height="45" alt="JavaScript" />
+  <img src="./assets/icons/java.svg" width="45" height="45" alt="Java" />
+  <img src="./assets/icons/cplusplus.svg" width="45" height="45" alt="C++" />
+</p>
+
+### Backend Development
+
+<p align="left">
+  <img src="./assets/icons/nodejs.svg" width="45" height="45" alt="Node.js" />
+  <img src="./assets/icons/express.svg" width="45" height="45" alt="Express.js" />
+  <img src="./assets/icons/mongodb.svg" width="45" height="45" alt="MongoDB" />
+  <img src="./assets/icons/sql.svg" width="45" height="45" alt="SQL" />
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="./assets/icons/react.svg" width="45" height="45" alt="React" />
+  <img src="./assets/icons/html5.svg" width="45" height="45" alt="HTML5" />
+  <img src="./assets/icons/css3.svg" width="45" height="45" alt="CSS3" />
+  <img src="./assets/icons/bootstrap.svg" width="45" height="45" alt="Bootstrap" />
+</p>
+
+### AI & Data Science
+
+<p align="left">
+  <img src="./assets/icons/scikitlearn.svg" width="45" height="45" alt="Scikit-learn" />
+  <img src="./assets/icons/pandas.svg" width="45" height="45" alt="Pandas" />
+  <img src="./assets/icons/numpy.svg" width="45" height="45" alt="NumPy" />
+  <img src="./assets/icons/jupyter.svg" width="45" height="45" alt="Jupyter Notebook" />
+</p>
+
+### Development Tools
+
+<p align="left">
+  <img src="./assets/icons/git.svg" width="45" height="45" alt="Git" />
+  <img src="./assets/icons/github.svg" width="45" height="45" alt="GitHub" />
+  <img src="./assets/icons/vscode.svg" width="45" height="45" alt="Visual Studio Code" />
+  <img src="./assets/icons/postman.svg" width="45" height="45" alt="Postman" />
+  <img src="./assets/icons/railway.svg" width="45" height="45" alt="Railway" />
 </p>
 
 ---
@@ -106,31 +114,29 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=maryamemaddd&show_icons=true&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&icon_color=60A5FA&border_color=1E3A8A"
-    alt="GitHub Stats"
-    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=maryamemaddd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="180"
+    alt="Maryam's GitHub Stats"
   />
-  &nbsp;
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&langs_count=8&bg_color=0A192F&title_color=3B82F6&text_color=E2E8F0&border_color=1E3A8A"
-    alt="Top Languages"
-    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryamemaddd&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Most Used Languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=maryamemaddd&background=0A192F&border=1E3A8A&stroke=1E3A8A&ring=3B82F6&fire=2563EB&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=94A3B8"
+    src="https://streak-stats.demolab.com?user=maryamemaddd&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
-    width="85%"
   />
 </p>
 
-<!-- ==================== CREATIVE ANIMATION ==================== -->
+---
 
 <!-- ==================== CREATIVE ANIMATION ==================== -->
 
-### ✦ Beyond the Code
+## ✦ Beyond the Code
 
 <p align="center">
   <img
@@ -139,44 +145,36 @@
     width="85%"
   />
 </p>
-```
 
+<p align="center">
+  <i>Learn. Build. Innovate.</i>
+</p>
 
 ---
 
-## 📬 Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/maryam-emad-hamdy">
     <img
-      src="https://img.shields.io/badge/LinkedIn-Maryam_Emad_Hamdy-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"
+      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"
     />
   </a>
-  &nbsp;&nbsp;
   <a href="mailto:maryamemad.nmh@gmail.com">
     <img
-      src="https://img.shields.io/badge/Email-maryamemad.nmh%40gmail.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"
+      src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Email"
     />
   </a>
-  &nbsp;&nbsp;
   <a href="https://github.com/maryamemaddd">
     <img
-      src="https://img.shields.io/badge/GitHub-maryamemaddd-0A192F?style=for-the-badge&logo=github&logoColor=white"
+      src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"
       alt="GitHub"
     />
   </a>
 </p>
 
-<!-- ==================== DISTINCTIVE FOOTER CARD ==================== -->
-
 <p align="center">
-  <a href="https://github.com/maryamemaddd">
-    <img
-      src="./assets/footer-card.svg"
-      alt="Thanks for visiting — Let's build something meaningful with AI"
-      width="100%"
-    />
-  </a>
+  <img src="./assets/footer-card.svg" alt="Footer" width="100%" />
 </p>
