@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/maryamemaddd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=AI+%2F+ML+Engineer;Specializing+in+Machine+Learning+%26+Deep+Learning;Building+End-to-End+Intelligent+Pipelines" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=AI+%2F+ML+Engineer;Machine+Learning+%26+Backend+Development;Node.js+%7C+FastAPI+%7C+Express+%7C+MongoDB" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,58 +12,21 @@
 
 ## 📌 About Me
 
-Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from Modern Academy for Computer Science and Information Technology. My core focus is in **Machine Learning and Deep Learning**, with practical experience engineering predictive ensemble models and generative AI systems. I am targeting **AI/ML Engineer** roles where I can develop and deploy scalable machine learning architectures.
+Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from Modern Academy for Computer Science and Information Technology with an academic focus on **Machine Learning**. I develop backend architectures and RESTful services using **Node.js/Express**, **MongoDB**, and **Python FastAPI**, implementing secure JWT authentication and bridging backend systems with AI models. Currently, I am expanding my practical skills through intensive training at the **Information Technology Institute (ITI)** in the **[my track]** track, targeting **AI/ML Engineer** and **backend-oriented** roles.
 
 ---
 
-## 🚀 Featured Projects
+## ⚡ What I'm Doing Now
 
-### 🧬 GenoScene — AI Forensic DNA Phenotyping
-> **Graduation Project — Grade: A+**  
-> *AI forensic DNA phenotyping system that predicts physical appearance traits from genomic data and generates photorealistic suspect composite faces.*
-
-- **Overview:** Takes 40 SNP markers and predicts eye color, hair color/shade, and skin pigmentation, then synthesizes a 1024×1024 facial composite using Stable Diffusion XL.
-- **Architecture:** Node.js/Express API Gateway + 2 Python FastAPI Microservices + MongoDB.
-- **Models & Performance:**
-  - **Eye Color:** SVC (~99% accuracy)
-  - **Hair Color & Shade:** Stacking ensemble of LightGBM, XGBoost, and HistGradientBoosting (~94.5% accuracy)
-  - **Skin Pigmentation:** LightGBM tuned with Optuna (~88% accuracy)
-- **Generative Pipeline:** Latent diffusion face synthesis with Stable Diffusion XL (1024×1024).
-- **Tech Stack:**  
-  <img src="https://img.shields.io/badge/Python-0A192F?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-0A192F?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-0A192F?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-0A192F?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-0A192F?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/PyTorch-0A192F?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/SDXL-0A192F?style=flat-square&logo=huggingface&logoColor=white" alt="SDXL" />
-  <img src="https://img.shields.io/badge/scikit--learn-0A192F?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/LightGBM-0A192F?style=flat-square&logoColor=white" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/XGBoost-0A192F?style=flat-square&logoColor=white" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Optuna-0A192F?style=flat-square&logo=optuna&logoColor=white" alt="Optuna" />
-- **Repository:** [![Repository Link](https://img.shields.io/badge/View_Repository-1D4ED8?style=flat-square&logo=github&logoColor=white)]([GenoScene Repository Link])
-
-<br/>
-
-### 🛒 Buyora — Full-Stack E-Commerce Platform
-> **Full-Stack Web Application (2026)**  
-> *Modern e-commerce platform offering end-to-end shopping operations, dynamic product catalog management, and seamless cart state persistence.*
-
-- **Overview:** Full-stack commercial web application supporting product discovery, real-time cart interactions, and structured database storage.
-- **Architecture:** Client-server web architecture with RESTful services and document-based data modeling.
-- **Tech Stack:**  
-  <img src="https://img.shields.io/badge/React-0A192F?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-0A192F?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-0A192F?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-0A192F?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Bootstrap-0A192F?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-- **Repository:** [![Repository Link](https://img.shields.io/badge/View_Repository-1D4ED8?style=flat-square&logo=github&logoColor=white)]([Buyora Repository Link])
+- 🎓 **ITI Training:** Enrolled in professional training at the **Information Technology Institute (ITI)** ([my track] track).
+- 💻 **Backend Focus:** Building robust REST APIs and services with **Node.js/Express** and **FastAPI**, implementing JWT authentication, and integrating backend workflows with AI models.
+- 📚 **Continuous Learning:** [what I'm currently learning].
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🧠 Machine Learning & Deep Learning
+### 🧠 Machine Learning
 <p align="left">
   <img src="https://img.shields.io/badge/Python-0A192F?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-0A192F?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
@@ -71,10 +34,9 @@ Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from 
   <img src="https://img.shields.io/badge/LightGBM-0A192F?style=for-the-badge&logoColor=white" alt="LightGBM" />
   <img src="https://img.shields.io/badge/XGBoost-0A192F?style=for-the-badge&logoColor=white" alt="XGBoost" />
   <img src="https://img.shields.io/badge/Optuna-0A192F?style=for-the-badge&logo=optuna&logoColor=white" alt="Optuna" />
-  <img src="https://img.shields.io/badge/Diffusers_(SDXL)-0A192F?style=for-the-badge&logo=huggingface&logoColor=white" alt="Diffusers (SDXL)" />
 </p>
 
-### 🌐 Backend & Web Development
+### 🌐 Backend Development
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-0A192F?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-0A192F?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
@@ -92,7 +54,7 @@ Hi, I'm **Maryam Emad Hamdy**, a Computer Science graduate (Class of 2026) from 
   <img src="https://img.shields.io/badge/ngrok-0A192F?style=for-the-badge&logo=ngrok&logoColor=white" alt="ngrok" />
 </p>
 
-### 🤖 AI Engineering & Productivity Tools
+### 🤖 AI Tools & Productivity
 <p align="left">
   <img src="https://img.shields.io/badge/ChatGPT-0A192F?style=for-the-badge&logoColor=white" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Claude-0A192F?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />

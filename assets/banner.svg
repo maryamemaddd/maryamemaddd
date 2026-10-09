@@ -90,7 +90,7 @@
   <text x="48" y="98" class="title">Maryam Emad Hamdy</text>
 
   <!-- Focus / Subtitle -->
-  <text x="48" y="128" class="subtitle">Machine Learning &amp; Deep Learning Practitioner</text>
+  <text x="48" y="128" class="subtitle">Machine Learning &amp; Backend Engineering</text>
 
   <!-- Education & Affiliation -->
   <text x="48" y="156" class="desc">Computer Science Graduate (2026) • Modern Academy for CS &amp; IT</text>
@@ -99,18 +99,18 @@
   <g transform="translate(48, 182)">
     <!-- Pill 1 -->
     <rect width="138" height="24" rx="6" fill="#0F2B48" stroke="#2563EB" stroke-width="1" stroke-opacity="0.4"/>
-    <text x="69" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">Forensic AI Phenotyping</text>
+    <text x="69" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">Machine Learning</text>
 
     <!-- Pill 2 -->
     <g transform="translate(146, 0)">
       <rect width="144" height="24" rx="6" fill="#0F2B48" stroke="#2563EB" stroke-width="1" stroke-opacity="0.4"/>
-      <text x="72" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">Diffusion &amp; Ensembles</text>
+      <text x="72" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">Backend &amp; REST APIs</text>
     </g>
 
     <!-- Pill 3 -->
     <g transform="translate(298, 0)">
       <rect width="146" height="24" rx="6" fill="#0F2B48" stroke="#2563EB" stroke-width="1" stroke-opacity="0.4"/>
-      <text x="73" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">End-to-End AI Pipelines</text>
+      <text x="73" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#93C5FD">AI Model Integration</text>
     </g>
   </g>
 
@@ -161,8 +161,8 @@
     <circle cx="140" cy="145" r="3" fill="#60A5FA"/>
 
     <!-- Labels -->
-    <text x="178" y="46" class="node-text">ML / DL</text>
-    <text x="178" y="128" class="node-text">SDXL</text>
+    <text x="178" y="46" class="node-text">ML / AI</text>
+    <text x="178" y="128" class="node-text">REST</text>
   </g>
 
   <!-- Bottom Accent Stripe -->
