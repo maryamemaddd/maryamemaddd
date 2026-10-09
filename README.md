@@ -95,13 +95,22 @@
 <p align="center">
 <a href="https://maryam-emad.surge.sh/" target="_blank">
   <img
-    src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-818CF8?style=for-the-badge"
+    src="./assets/portfolio.svg"
     alt="Portfolio"
+    width="28"
+    height="28"
   />
+  Portfolio
 </a>
-    <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Maryam_Emad_Hamdy-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+<a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank">
+  <img
+    src="./assets/linkedin.svg"
+    alt="LinkedIn"
+    width="28"
+    height="28"
+  />
+  LinkedIn
+</a>
   <a href="mailto:maryamemad.nmh@gmail.com">
     <img
       src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
