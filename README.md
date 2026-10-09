@@ -96,7 +96,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" width="100%" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/output/github-contribution-grid-snake.svg" width="70%" />
   </picture>
 </p>
 
