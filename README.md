@@ -1,6 +1,4 @@
-<!-- ==================== ABOUT ME ==================== -->
 
-<h1 align="center">Hi there, I'm Maryam 👋</h1>
 
 <p align="center">
   <img src="./assets/profile-card.svg" alt="Maryam Emad Hamdy - Profile" width="100%" />
