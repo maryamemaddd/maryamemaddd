@@ -93,13 +93,7 @@
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://maryam-emad.surge.sh/" target="_blank">
-    <img
-      src="./assets/icons/portfolio.svg"
-      alt="Portfolio"
-      height="40"
-    />
-  </a>
+  <a href="https://maryam-emad.surge.sh/" target="_blank"> <img src="./assets/icons/portfolio.svg" alt="Portfolio" height="28" /> </a>
   <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank"> <img src="./assets/icons/linkedin.svg" alt="" height="28" /> </a>
   <a href="mailto:maryamemad.nmh@gmail.com">
     <img
