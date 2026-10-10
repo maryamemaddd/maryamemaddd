@@ -100,13 +100,7 @@
       height="40"
     />
   </a>
-  <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank">
-    <img
-      src="./assets/icons/linkedin.svg"
-      alt="LinkedIn"
-      height="40"
-    />
-  </a>
+  <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank"> <img src="./assets/icons/linkedin.svg" alt="LinkedIn" height="28" /> </a>
   <a href="mailto:maryamemad.nmh@gmail.com">
     <img
       src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
