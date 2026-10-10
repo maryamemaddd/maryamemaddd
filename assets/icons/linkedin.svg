@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="28" viewBox="0 0 250 28"> <rect width="250" height="28" fill="#1D4ED8"/> <rect width="40" height="28" fill="#555"/> <path fill="#fff" d="M13 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm-1.8 2h3.6v12h-3.6zm5.5 0h3.4v1.6h.05a3.7 3.7 0 0 1 3.3-1.9c3.5 0 4.2 2.3 4.2 5.2V22H24v-6.3c0-1.5-.03-3.3-2-3.3s-2.2 1.6-2.2 3.2V22h-3.6z"/> <g fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="bold"> <text x="130" y="17.5" text-anchor="middle">MARYAM EMAD HAMDY</text> </g> </svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="28" viewBox="0 0 174 28">
+  <rect width="174" height="28" fill="#1D4ED8"/>
+  <rect width="40" height="28" fill="#555"/>
+
+  <path fill="#fff" d="M13 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm-1.8 2h3.6v12h-3.6zm5.5 0h3.4v1.6h.05a3.7 3.7 0 0 1 3.3-1.9c3.5 0 4.2 2.3 4.2 5.2V22H24v-6.3c0-1.5-.03-3.3-2-3.3s-2.2 1.6-2.2 3.2V22h-3.6z"/>
+
+  <text
+    x="107"
+    y="17.5"
+    text-anchor="middle"
+    fill="#fff"
+    font-family="Verdana, Arial, sans-serif"
+    font-size="10"
+    font-weight="bold"
+  >MARYAM EMAD HAMDY</text>
