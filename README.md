@@ -17,9 +17,9 @@
   <img src="https://img.shields.io/badge/ITI-Trainee-C084FC?style=for-the-badge" alt="ITI Trainee" />
 </p>
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://komarev.com/ghpvc/?username=maryamemaddd&label=Profile%20Views&color=818CF8&style=flat" alt="Profile Views" />
-</p> -->
+</p> 
 
 ---
 
