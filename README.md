@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Cairo-Egypt-818CF8?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/🎓_Graduate-2026-38BDF8?style=for-the-badge" alt="Graduate 2026" />
+  <img src="https://img.shields.io/badge/_Cairo-Egypt-818CF8?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/_Graduate-2026-38BDF8?style=for-the-badge" alt="Graduate 2026" />
   <img src="https://img.shields.io/badge/ITI-Trainee-C084FC?style=for-the-badge" alt="ITI Trainee" />
 </p>
 
@@ -23,49 +23,49 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
-* 🎓 Computer Science graduate (2026) from Modern Academy for Computer Science and Information Technology.
-* 🤖 Hands-on experience in Machine Learning, including model training, evaluation, and feature selection.
-* ⚙️ Worked with Node.js, Express.js, MongoDB, and REST APIs.
-* 🧬 Integrated AI models with backend services through my graduation project, **GenoScene**.
-* 📚 Currently training in Backend Development using Node.js at ITI.
-* 🎯 Seeking entry-level opportunities in **AI/ML Engineering** or **Backend Development**.
-
----
-
-## 🚀 What I'm Doing Now
-
-* 🏢 **ITI Training:** Learning Backend Fundamentals using Node.js (2026–Present).
-* 💻 **Self-Learning Backend Development:** Practicing Node.js, Express.js, MongoDB, and REST API development.
-* 🧠 **Generative AI:** Exploring Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models (LLMs).
+*  Computer Science graduate (2026) from Modern Academy for Computer Science and Information Technology.
+*  Hands-on experience in Machine Learning, including model training, evaluation, and feature selection.
+*  Worked with Node.js, Express.js, MongoDB, and REST APIs.
+*  Integrated AI models with backend services through my graduation project, **GenoScene**.
+*  Currently training in Backend Development using Node.js at ITI.
+*  Seeking entry-level opportunities in **AI/ML Engineering** or **Backend Development**.
 
 ---
 
-## 🏆 Training & Achievements
+##  What I'm Doing Now
 
-* 🥇 **4th Place Nationwide — DIGITOPIA Innovation Competition**
+*  **ITI Training:** Learning Backend Fundamentals using Node.js (2026–Present).
+*  **Self-Learning Backend Development:** Practicing Node.js, Express.js, MongoDB, and REST API development.
+*  **Generative AI:** Exploring Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models (LLMs).
+
+---
+
+##  Training & Achievements
+
+*  **4th Place Nationwide — DIGITOPIA Innovation Competition**
   - Ministry of Communications and Information Technology (MCIT), November 2025.
   - Placed 4th nationwide among 6,500+ teams.
   - Software Solutions & AI Track — Impact Innovator Category.
 
-* 💻 **Backend Fundamentals using Node.js** — ITI (2026–Present).
-* 🌐 **Web Development with Node.js** — IT Gate Academy (2026).
-* 🤖 **Machine Learning With Python** — IT Gate Academy (2025).
-* 📊 **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
-* 🐍 **Master Python from Beginner to Advanced** — Udemy (2025).
+*  **Backend Fundamentals using Node.js** — ITI (2026–Present).
+*  **Web Development with Node.js** — IT Gate Academy (2026).
+*  **Machine Learning With Python** — IT Gate Academy (2025).
+*  **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
+*  **Master Python from Beginner to Advanced** — Udemy (2025).
 
 ---
 
 
-## 🛠️ Languages & Tools 
+##  Languages & Tools 
 
 <p align="center"> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/python.svg" alt="Python" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/javascript.svg" alt="JavaScript" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/java.svg" alt="Java" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/cplusplus.svg" alt="C++" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/express.svg" alt="Express" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/sql.svg" alt="SQL" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/react.svg" alt="React" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/html5.svg" alt="HTML5" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/css3.svg" alt="CSS3" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/bootstrap.svg" alt="Bootstrap" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/scikitlearn.svg" alt="Scikit-Learn" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/pandas.svg" alt="Pandas" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/numpy.svg" alt="NumPy" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/jupyter.svg" alt="Jupyter" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/git.svg" alt="Git" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/github.svg" alt="GitHub" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/vscode.svg" alt="VS Code" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/postman.svg" alt="Postman" width="48" height="48" /> <img src="https://raw.githubusercontent.com/maryamemaddd/maryamemaddd/main/assets/icons/railway.svg" alt="Railway" width="48" height="48" /> </p> 
 
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <p align="center">
   <img
@@ -90,7 +90,7 @@
 ---
 
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <p align="center">
   <!-- <a href="https://maryam-emad.surge.sh/" target="_blank"> <img src="./assets/icons/portfolio.svg" alt="Portfolio" height="28" /> </a> -->
