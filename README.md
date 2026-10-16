@@ -11,7 +11,7 @@
   />
 </p> -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://img.shields.io/badge/_Cairo-Egypt-818CF8?style=for-the-badge" alt="Location" />
   <img src="https://img.shields.io/badge/_Graduate-2026-38BDF8?style=for-the-badge" alt="Graduate 2026" />
   <img src="https://img.shields.io/badge/ITI-Trainee-C084FC?style=for-the-badge" alt="ITI Trainee" />
@@ -115,4 +115,4 @@
 
 <p align="center">
   <img src="./assets/footer-card.svg" alt="Footer" width="100%" />
-</p>
+</p> -->
