@@ -18,8 +18,7 @@
 </p>
 
  <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maryamemaddd&label=Profile%20Views&color=818CF8&style=flat" alt="Profile Views" />
-</p> 
+  <img src="https://komarev.com/ghpvc/?username=maryamemaddd&label=Profile%20Views&color=818CF8&style=flat" alt="Profile Views" /></p> 
 
 ---
 
