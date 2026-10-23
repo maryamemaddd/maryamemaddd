@@ -49,7 +49,6 @@
   - Software Solutions & AI Track — Impact Innovator Category.
 
   **Backend Fundamentals using Node.js** — ITI (2026–Present).
-  <br>
   
   **Web Development with Node.js** — IT Gate Academy (2026).
   <br>
