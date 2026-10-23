@@ -48,7 +48,7 @@
   - Placed 4th nationwide among 6,500+ teams.
   - Software Solutions & AI Track — Impact Innovator Category.
 
-  **Backend Fundamentals using Node.js** — ITI (2026–Present).
+  - **Backend Fundamentals using Node.js** — ITI (2026–Present).
   **Web Development with Node.js** — IT Gate Academy (2026).
   **Machine Learning With Python** — IT Gate Academy (2025).
   **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
