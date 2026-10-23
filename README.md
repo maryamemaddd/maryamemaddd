@@ -45,8 +45,8 @@
 
 *  **4th Place Nationwide — DIGITOPIA Innovation Competition**
   - Ministry of Communications and Information Technology (MCIT), November 2025.
-  - Placed 4th nationwide among 6,500+ teams.
-  - Software Solutions & AI Track — Impact Innovator Category.
+   Placed 4th nationwide among 6,500+ teams.
+   Software Solutions & AI Track — Impact Innovator Category.
 
 *  **Backend Fundamentals using Node.js** — ITI (2026–Present).
 *  **Web Development with Node.js** — IT Gate Academy (2026).
