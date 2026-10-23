@@ -1,6 +1,6 @@
 
 
-<!-- <p align="center">
+ <p align="center">
   <img src="./assets/profile-card.svg" alt="Maryam Emad Hamdy - Profile" width="100%" />
 </p>
 
@@ -9,9 +9,9 @@
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Backend+Developer;Building+AI-Powered+Solutions;Always+Learning%2C+Always+Building"
     alt="Typing SVG"
   />
-</p> -->
+</p> 
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/_Cairo-Egypt-818CF8?style=for-the-badge" alt="Location" />
   <img src="https://img.shields.io/badge/_Graduate-2026-38BDF8?style=for-the-badge" alt="Graduate 2026" />
   <img src="https://img.shields.io/badge/ITI-Trainee-C084FC?style=for-the-badge" alt="ITI Trainee" />
@@ -93,7 +93,7 @@
 ##  Connect With Me
 
 <p align="center">
-  <!-- <a href="https://maryam-emad.surge.sh/" target="_blank"> <img src="./assets/icons/portfolio.svg" alt="Portfolio" height="28" /> </a> 
+  <a href="https://maryam-emad.surge.sh/" target="_blank"> <img src="./assets/icons/portfolio.svg" alt="Portfolio" height="28" /> </a> 
   <a href="https://linkedin.com/in/maryam-emad-hamdy" target="_blank"> <img src="./assets/icons/linkedin.svg" alt="" height="28" /> </a>
   <a href="mailto:maryamemad.nmh@gmail.com">
     <img
