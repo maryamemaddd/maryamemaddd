@@ -51,11 +51,11 @@
   **Backend Fundamentals using Node.js** — ITI (2026–Present).
   
   **Web Development with Node.js** — IT Gate Academy (2026).
-  <br>
+  
   **Machine Learning With Python** — IT Gate Academy (2025).
-  <br>
+  
   **Data Science, Machine Learning & NLP Bootcamp** — Udemy (2025).
-  <br>
+  
   **Master Python from Beginner to Advanced** — Udemy (2025).
 
 ---
